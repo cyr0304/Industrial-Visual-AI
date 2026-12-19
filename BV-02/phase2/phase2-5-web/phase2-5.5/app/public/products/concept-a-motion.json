@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "productId": "BV02-A",
+  "source_glb_sha256": "4d1276aab5225b4bb1e8929b9b17faea6c695b0a33c2e26f0dcba3dd5771e0bc",
+  "kind": "native",
+  "source": {
+    "path": "BV-02/runs/20261110_163959_e8f3e00d/BV-02.glb",
+    "sha256": "4d1276aab5225b4bb1e8929b9b17faea6c695b0a33c2e26f0dcba3dd5771e0bc"
+  },
+  "clip": "BV-02 quarter turn",
+  "targetNode": 20,
+  "targetName": "Quarter turn | frames 1-25",
+  "children": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "startSeconds": 0.0416666679084301,
+  "endSeconds": 1.0416666269302368,
+  "samples": 25,
+  "startQuaternion": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+  ],
+  "endQuaternion": [
+    0.0,
+    0.7071068286895752,
+    -0.0,
+    0.7071067094802856
+  ],
+  "axis": [
+    0,
+    1,
+    0
+  ],
+  "travelDegrees": 90
+}

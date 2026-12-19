@@ -1,0 +1,22 @@
+[
+  {
+    "href": "/",
+    "title": "首页"
+  },
+  {
+    "href": "/products",
+    "title": "产品中心"
+  },
+  {
+    "href": "/compare",
+    "title": "产品对比"
+  },
+  {
+    "href": "/media",
+    "title": "视频中心"
+  },
+  {
+    "href": "/about",
+    "title": "关于项目"
+  }
+]

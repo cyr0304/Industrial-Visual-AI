@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "productId": "BV02-B2",
+  "source_glb_sha256": "fb713b89d61c5c0c1213a9e597c91b72526c9bb7b8abcca19b1462060426433b",
+  "kind": "axes",
+  "source": {
+    "path": "BV-02/concept-b2/deliverables/round-02/scenes/Operation.blend",
+    "sha256": "676a45af77824bc0416259b53c6e43fd88a84755c6ef482113c1494dedd1d72b"
+  },
+  "seconds": 3.433333333333333,
+  "travelDegrees": 90,
+  "inputReadout": {
+    "label": "手轮",
+    "track": 0
+  },
+  "tracks": [
+    {
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "pivot": [
+        0.0,
+        2.0643999576568604,
+        0.5529999732971191
+      ],
+      "degrees": -1440,
+      "partIds": [
+        "B225",
+        "B228",
+        "B226",
+        "B222",
+        "B221",
+        "B227"
+      ]
+    },
+    {
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "degrees": 90,
+      "partIds": [
+        "B206",
+        "B207L",
+        "B213",
+        "B207U",
+        "B223",
+        "B224"
+      ]
+    }
+  ]
+}

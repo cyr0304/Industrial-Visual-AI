@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "resolveJsonModule": true,
+    "paths": {
+      "@bv02/*": ["../../../../BV-02/phase2/phase2-5-web/phase2-5.5/app/*"],
+      "three": ["./node_modules/@types/three/index.d.ts"],
+      "three/addons/*": ["./node_modules/@types/three/examples/jsm/*"]
+    }
+  },
+  "include": ["b2-demo", "vite.b2.config.ts"]
+}

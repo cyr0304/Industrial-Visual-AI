@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <script vite-ignore src="/results-assets/assets/iva-theme-preference-v1.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>成果查看 · 工业工作台</title>
+</head>
+<body>
+<main class="shell" id="results-view">
+  <header class="masthead">
+    <span class="brand">IVA 工业工作台</span>
+    <div class="header-links"><a class="back-link" id="engineering" hidden>工程查看</a><a class="back-link" id="workbench" href="/">← 返回工作台</a></div>
+  </header>
+  <div class="heading"><h1 id="result-title">成果查看</h1><p id="result-subtitle"></p></div>
+  <div id="result-navigation"></div>
+  <section class="result-state" id="result-state" aria-label="成果生成状态" hidden>
+    <h2 id="result-state-title">任务处理状态</h2>
+    <dl><div><dt>三维模型</dt><dd id="result-model-state"></dd></div><div><dt>产品影片</dt><dd id="result-video-state"></dd></div></dl>
+    <p id="result-state-message" hidden></p>
+    <a id="result-diagnostic" hidden>查看 CAD 检查详情</a>
+    <button type="button" class="quiet" id="result-refresh" hidden>刷新状态</button>
+  </section>
+  <div class="layout" id="result-layout">
+    <section class="viewer" aria-label="模型与影片">
+      <div class="viewer-top"><span id="viewport-label">三维视图</span><span id="asset-status" role="status"></span></div>
+      <div class="viewport">
+        <div id="canvas-host" class="canvas-host" role="group" aria-label="三维视口"></div>
+        <video id="film" aria-label="产品影片" controls playsinline preload="none" hidden></video>
+        <p id="film-empty" class="film-empty" role="status" hidden>新版影片尚未就绪，请查看全面展示状态。</p>
+        <div id="result-pins" class="pins" aria-label="局部特征" hidden></div>
+      </div>
+      <div class="viewer-bottom" id="model-tools" hidden>
+        <span class="mouse-hint">拖动旋转 · 滚轮缩放</span><span class="touch-hint">单指旋转 · 双指缩放</span>
+        <div class="toolbar-glass" role="group" aria-label="三维工具栏">
+          <div class="tool-group" role="group" aria-label="视图"><span class="tool-label" aria-hidden="true">视图</span>
+            <button type="button" class="tool-button" data-model-control id="reset-view" title="恢复默认观察角度" disabled>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 5H1V2m.4 3A6 6 0 1 1 2 12"/></svg><span>复位视角</span>
+            </button>
+          </div>
+          <div class="tool-group" id="result-model-group" role="group" aria-label="模型操作" hidden><span class="tool-label" aria-hidden="true">模型操作</span>
+            <button type="button" class="tool-button" id="clear-result-selection" title="清除部件选择与隔离" disabled>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8s2.6-4.5 7-4.5S15 8 15 8s-2.6 4.5-7 4.5S1 8 1 8Z"/><circle cx="8" cy="8" r="1.7"/></svg><span>清除选择</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="viewer-bottom" id="film-footer" hidden><span>产品影片</span></div>
+    </section>
+    <aside class="side" id="result-side" aria-label="当前观察内容">
+      <div id="result-controls"></div>
+      <details class="qa-panel" id="result-qa" hidden>
+        <summary><span>检查结果</span><span id="qa-state"></span></summary>
+        <dl id="qa-checks"></dl>
+      </details>
+    </aside>
+  </div>
+</main>
+<script type="module" src="./results.ts"></script>
+</body>
+</html>

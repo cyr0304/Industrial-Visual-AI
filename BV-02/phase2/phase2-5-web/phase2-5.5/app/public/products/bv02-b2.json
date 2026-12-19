@@ -1,0 +1,52 @@
+{
+  "id": "BV02-B2",
+  "name": "三片式耳轴固定球球阀",
+  "description": "三片式阀体、上下耳轴与双侧弹簧阀座。偏置手轮经蜗轮蜗杆驱动球芯，四圈对应 90° 行程。",
+  "model": "/models/bv02-b2.glb",
+  "bom": "/products/concept-b2-part-mapping.json",
+  "camera": {
+    "hero": [
+      0.65,
+      0.46,
+      1.2
+    ],
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "side": [
+      1,
+      0,
+      0
+    ],
+    "top": [
+      0,
+      1,
+      1e-05
+    ]
+  },
+  "animation": "/products/concept-b2-motion.json",
+  "explosion": "/products/concept-b2-explosion.json",
+  "section": "/products/concept-b2-section.json",
+  "partCount": 66,
+  "bomCount": 29,
+  "capabilities": {
+    "partSelection": true,
+    "bomInspector": true,
+    "explodedView": true,
+    "mechanicalAnimation": true,
+    "sectionView": true,
+    "liveClipping": false
+  },
+  "parameters": {
+    "结构类型": "三片式阀体、上下耳轴",
+    "驱动方式": "手轮、蜗轮蜗杆",
+    "连接方式": "端法兰；阀体通长螺栓连接",
+    "通径半径": "0.430 BU",
+    "端面距": "4.800 BU",
+    "每端法兰孔": "8 个",
+    "阀座": "双侧弹簧阀座，每侧 8 件弹簧",
+    "演示传动比": "16∶1"
+  }
+}

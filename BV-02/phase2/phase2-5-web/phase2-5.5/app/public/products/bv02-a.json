@@ -1,0 +1,50 @@
+{
+  "id": "BV02-A",
+  "name": "基础浮动球球阀",
+  "description": "一体式阀体集成两端法兰，螺栓连接顶盖，红色手柄经阀杆直接驱动球芯。",
+  "model": "/models/bv02-a.glb",
+  "bom": "/products/concept-a-part-mapping.json",
+  "camera": {
+    "hero": [
+      0.95,
+      0.52,
+      1.2
+    ],
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "side": [
+      1,
+      0,
+      0
+    ],
+    "top": [
+      0,
+      1,
+      1e-05
+    ]
+  },
+  "animation": "/products/concept-a-motion.json",
+  "explosion": "/products/concept-a-explosion.json",
+  "section": "/products/concept-a-section.json",
+  "partCount": 21,
+  "bomCount": 21,
+  "capabilities": {
+    "partSelection": true,
+    "bomInspector": true,
+    "explodedView": true,
+    "mechanicalAnimation": true,
+    "sectionView": true,
+    "liveClipping": true
+  },
+  "parameters": {
+    "结构类型": "一体阀体、螺栓连接顶盖",
+    "驱动方式": "手动杠杆直驱",
+    "连接方式": "整体端法兰",
+    "通径半径": "0.270 BU",
+    "端面距": "3.440 BU",
+    "每端法兰孔": "8 个"
+  }
+}

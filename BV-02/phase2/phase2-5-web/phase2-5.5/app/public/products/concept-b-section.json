@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "productId": "BV02-B",
+  "source_glb_sha256": "abb137d6c142bfe7cbcf616e54540ce77c4d00ee39c9f925af941e2aad4834e4",
+  "intact": [
+    "BV02-10",
+    "BV02-11"
+  ],
+  "contactEdits": {
+    "BV02-02": {
+      "scale": 0.998
+    },
+    "BV02-03": {
+      "x": -0.8177777777777777,
+      "shift": 0.0023703703703703703
+    },
+    "BV02-04": {
+      "x": 0.8177777777777777,
+      "shift": -0.0023703703703703703
+    }
+  },
+  "presets": [
+    {
+      "id": "axial",
+      "label": "轴向剖视",
+      "axis": 2,
+      "normalSign": -1,
+      "position": -0.001540741,
+      "min": -0.95,
+      "max": 0.95,
+      "open": {
+        "url": "/models/bv02-b-section-axial.glb",
+        "sha256": "990ae5ac6aad3be624690c210e930f0a71be003b735d2c111cdb0cc9842572c3",
+        "parts": [
+          "BV02-01",
+          "BV02-02",
+          "BV02-03",
+          "BV02-04",
+          "BV02-05",
+          "BV02-06",
+          "BV02-07",
+          "BV02-08",
+          "BV02-09",
+          "BV02-10",
+          "BV02-11",
+          "BV02-12",
+          "BV02-13",
+          "BV02-14",
+          "BV02-15",
+          "BV02-21"
+        ],
+        "source": {
+          "path": "phase2/phase2-3-cross-section/production/20261110_195025_7631e66b/concept_b/scenes/axial.blend",
+          "sha256": "9baca1f3bff45ec61d4136cc42bbc2e2be56aedbbc64a8a494156197ecf12388"
+        },
+        "qa": {
+          "path": "phase2/phase2-3-cross-section/logs/20261110_195025_7631e66b/concept_b/axial-prepare.result.json",
+          "sha256": "b2685e6db2173d9f374667b1c265373c22898e8d328cf475818e7f7ac3066c77"
+        },
+        "frame": 1
+      },
+      "closed": {
+        "url": "/models/bv02-b-section-closed.glb",
+        "sha256": "0bcf1bf6748a6c744975397533eee830b48472611e89929ff056837a87e6c63e",
+        "parts": [
+          "BV02-01",
+          "BV02-02",
+          "BV02-03",
+          "BV02-04",
+          "BV02-05",
+          "BV02-06",
+          "BV02-07",
+          "BV02-08",
+          "BV02-09",
+          "BV02-10",
+          "BV02-11",
+          "BV02-12",
+          "BV02-13",
+          "BV02-14",
+          "BV02-15",
+          "BV02-21"
+        ],
+        "source": {
+          "path": "phase2/phase2-3-cross-section/production/20261110_195025_7631e66b/concept_b/scenes/closed.blend",
+          "sha256": "18bc9bdfddb07c69ec634a076fb622d0aa67dc2b0e18047ec28a7c1e6a51a565"
+        },
+        "qa": {
+          "path": "phase2/phase2-3-cross-section/logs/20261110_195025_7631e66b/concept_b/closed-prepare.result.json",
+          "sha256": "5a139a0c5ab0ff662a6f732908296102c2719ca44ddebc6d13bb9ed79aba0807"
+        },
+        "frame": 25
+      }
+    },
+    {
+      "id": "transverse",
+      "label": "横向剖视",
+      "axis": 0,
+      "normalSign": -1,
+      "position": 0.5699,
+      "min": -1.78,
+      "max": 1.78,
+      "open": {
+        "url": "/models/bv02-b-section-transverse.glb",
+        "sha256": "17fdec0a7d0e88058f54934b25815e8aae23324169779e348f19e8170922f40e",
+        "parts": [
+          "BV02-01",
+          "BV02-02",
+          "BV02-03",
+          "BV02-04",
+          "BV02-05",
+          "BV02-06",
+          "BV02-07",
+          "BV02-08",
+          "BV02-09",
+          "BV02-10",
+          "BV02-11",
+          "BV02-13",
+          "BV02-14",
+          "BV02-15",
+          "BV02-16",
+          "BV02-17",
+          "BV02-18",
+          "BV02-20",
+          "BV02-21"
+        ],
+        "source": {
+          "path": "phase2/phase2-3-cross-section/production/20261110_195025_7631e66b/concept_b/scenes/transverse.blend",
+          "sha256": "9f6f7c2e353f3b50589d814c9eeb4642ca09b00c3b31f3ee7f4376017bee5ec0"
+        },
+        "qa": {
+          "path": "phase2/phase2-3-cross-section/logs/20261110_195025_7631e66b/concept_b/transverse-prepare.result.json",
+          "sha256": "0b5d48fa00cc5a31878ffbc8bc10e10b3142747fe990a5ea4fefcf84ebe52d94"
+        },
+        "frame": 1
+      },
+      "closed": null
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+.pmi-row{padding:8px 0;display:grid;grid-template-columns:1fr auto;gap:3px 8px;border-bottom:1px solid currentColor;border-bottom-color:color-mix(in srgb,currentColor 16%,transparent)}
+.pmi-row>span,.pmi-row>small{grid-column:1;font-size:11px;opacity:.85}.pmi-row>button{grid-column:2;grid-row:1/span 2}.pmi-row>small{color:var(--accent,currentColor)}
+.pmi-pin{position:absolute;z-index:2;pointer-events:none;max-width:58%;white-space:normal;font:600 12px/1.4 system-ui;color:#fff;background:#203c48;padding:4px 8px;border-radius:5px;transform:translate(-3px,7px);border:1px solid #c1ebff}
+.pmi-pin::before{content:"";position:absolute;top:-10px;left:-1px;width:6px;height:6px;border:1px solid #fff;border-radius:50%;background:#173742}.pmi-pin[hidden]{display:none}

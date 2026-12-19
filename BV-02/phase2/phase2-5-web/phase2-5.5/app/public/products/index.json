@@ -1,0 +1,17 @@
+{
+  "BV02-A": {
+    "config": "/products/bv02-a.json",
+    "name": "基础浮动球球阀",
+    "partCount": 21
+  },
+  "BV02-B": {
+    "config": "/products/bv02-b.json",
+    "name": "尺寸变体球阀",
+    "partCount": 21
+  },
+  "BV02-B2": {
+    "config": "/products/bv02-b2.json",
+    "name": "三片式耳轴固定球球阀",
+    "partCount": 66
+  }
+}

@@ -1,0 +1,505 @@
+[
+  {
+    "id": "a-showcase",
+    "product": "a",
+    "kind": "showcase",
+    "title": "综合产品展示",
+    "description": "按外观、启闭、装配与内部剖视的顺序观看完整展品。",
+    "duration": 54.2,
+    "source": "/videos/a-showcase.mp4",
+    "poster": "/posters/a-showcase.webp",
+    "captions": "/captions/a-showcase.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "基础浮动球球阀"
+      },
+      {
+        "time": 3.1666666666666665,
+        "title": "360° 产品旋转"
+      },
+      {
+        "time": 14.566666666666666,
+        "title": "开启与关闭"
+      },
+      {
+        "time": 23.933333333333334,
+        "title": "零件爆炸与复原"
+      },
+      {
+        "time": 38.3,
+        "title": "内部剖视"
+      },
+      {
+        "time": 49.96666666666667,
+        "title": "片尾与概念声明"
+      }
+    ]
+  },
+  {
+    "id": "a-turntable",
+    "product": "a",
+    "kind": "turntable",
+    "title": "360° 产品旋转",
+    "description": "围绕完整装配旋转，观察阀体、法兰及驱动件的布置。",
+    "duration": 12.0,
+    "source": "/videos/a-turntable.mp4",
+    "poster": "/posters/a-turntable.webp",
+    "captions": "/captions/a-turntable.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "完整装配"
+      },
+      {
+        "time": 3.0,
+        "title": "法兰与阀体"
+      },
+      {
+        "time": 7.0,
+        "title": "另一侧外观"
+      }
+    ]
+  },
+  {
+    "id": "a-operation",
+    "product": "a",
+    "kind": "operation",
+    "title": "开启与关闭",
+    "description": "查看关闭、反向复位和再开启；同步剖视窗呈现球芯姿态。",
+    "duration": 10.0,
+    "source": "/videos/a-operation.mp4",
+    "poster": "/posters/a-operation.webp",
+    "captions": "/captions/a-operation.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "开启姿态"
+      },
+      {
+        "time": 1.4333333333333333,
+        "title": "向关闭位置转动"
+      },
+      {
+        "time": 3.933333333333333,
+        "title": "关闭姿态"
+      },
+      {
+        "time": 6.0,
+        "title": "反向复位"
+      },
+      {
+        "time": 8.5,
+        "title": "恢复开启"
+      }
+    ]
+  },
+  {
+    "id": "a-exploded",
+    "product": "a",
+    "kind": "exploded",
+    "title": "零件爆炸与复原",
+    "description": "观看零件按展示位置展开并回到装配状态。位移仅用于说明装配关系。",
+    "duration": 16.0,
+    "source": "/videos/a-exploded.mp4",
+    "poster": "/posters/a-exploded.webp",
+    "captions": "/captions/a-exploded.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "完整装配"
+      },
+      {
+        "time": 0.8333333333333334,
+        "title": "零件逐步分离"
+      },
+      {
+        "time": 6.8,
+        "title": "观察展开的组件"
+      },
+      {
+        "time": 9.2,
+        "title": "逐步复原"
+      },
+      {
+        "time": 14.433333333333334,
+        "title": "恢复完整装配"
+      }
+    ]
+  },
+  {
+    "id": "a-cutaway",
+    "product": "a",
+    "kind": "cutaway",
+    "title": "内部剖视",
+    "description": "沿正式剖面观察球芯、阀座、流道和传动部件。",
+    "duration": 15.0,
+    "source": "/videos/a-cutaway.mp4",
+    "poster": "/posters/a-cutaway.webp",
+    "captions": "/captions/a-cutaway.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "外形与切入"
+      },
+      {
+        "time": 2.5,
+        "title": "轴向剖视 · 开启 0°"
+      },
+      {
+        "time": 5.0,
+        "title": "轴向剖视 · 关闭 90°"
+      },
+      {
+        "time": 6.966666666666667,
+        "title": "横向剖视 · 球芯与近侧阀座"
+      },
+      {
+        "time": 9.0,
+        "title": "阀体与内部装配"
+      },
+      {
+        "time": 11.3,
+        "title": "阀杆与填料局部"
+      },
+      {
+        "time": 13.3,
+        "title": "恢复完整外观"
+      }
+    ]
+  },
+  {
+    "id": "b-showcase",
+    "product": "b",
+    "kind": "showcase",
+    "title": "综合产品展示",
+    "description": "按外观、启闭、装配与内部剖视的顺序观看完整展品。片末加入 A/B 同尺度与法兰孔阵列对比。",
+    "duration": 57.93333333333333,
+    "source": "/videos/b-showcase.mp4",
+    "poster": "/posters/b-showcase.webp",
+    "captions": "/captions/b-showcase.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "同系列尺寸变体球阀"
+      },
+      {
+        "time": 3.466666666666667,
+        "title": "360° 产品旋转"
+      },
+      {
+        "time": 14.5,
+        "title": "开启与关闭"
+      },
+      {
+        "time": 22.433333333333334,
+        "title": "零件爆炸与复原"
+      },
+      {
+        "time": 36.63333333333333,
+        "title": "内部剖视"
+      },
+      {
+        "time": 48.13333333333333,
+        "title": "A/B 同尺度参数对比"
+      },
+      {
+        "time": 54.733333333333334,
+        "title": "片尾与概念声明"
+      }
+    ]
+  },
+  {
+    "id": "b-turntable",
+    "product": "b",
+    "kind": "turntable",
+    "title": "360° 产品旋转",
+    "description": "围绕完整装配旋转，观察阀体、法兰及驱动件的布置。",
+    "duration": 12.0,
+    "source": "/videos/b-turntable.mp4",
+    "poster": "/posters/b-turntable.webp",
+    "captions": "/captions/b-turntable.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "完整装配"
+      },
+      {
+        "time": 3.0,
+        "title": "法兰与阀体"
+      },
+      {
+        "time": 7.0,
+        "title": "另一侧外观"
+      }
+    ]
+  },
+  {
+    "id": "b-operation",
+    "product": "b",
+    "kind": "operation",
+    "title": "开启与关闭",
+    "description": "查看关闭、反向复位和再开启；同步剖视窗呈现球芯姿态。",
+    "duration": 10.0,
+    "source": "/videos/b-operation.mp4",
+    "poster": "/posters/b-operation.webp",
+    "captions": "/captions/b-operation.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "开启姿态"
+      },
+      {
+        "time": 1.4333333333333333,
+        "title": "向关闭位置转动"
+      },
+      {
+        "time": 3.933333333333333,
+        "title": "关闭姿态"
+      },
+      {
+        "time": 6.0,
+        "title": "反向复位"
+      },
+      {
+        "time": 8.5,
+        "title": "恢复开启"
+      }
+    ]
+  },
+  {
+    "id": "b-exploded",
+    "product": "b",
+    "kind": "exploded",
+    "title": "零件爆炸与复原",
+    "description": "观看零件按展示位置展开并回到装配状态。位移仅用于说明装配关系。",
+    "duration": 16.0,
+    "source": "/videos/b-exploded.mp4",
+    "poster": "/posters/b-exploded.webp",
+    "captions": "/captions/b-exploded.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "完整装配"
+      },
+      {
+        "time": 0.8333333333333334,
+        "title": "零件逐步分离"
+      },
+      {
+        "time": 6.8,
+        "title": "观察展开的组件"
+      },
+      {
+        "time": 9.2,
+        "title": "逐步复原"
+      },
+      {
+        "time": 14.433333333333334,
+        "title": "恢复完整装配"
+      }
+    ]
+  },
+  {
+    "id": "b-cutaway",
+    "product": "b",
+    "kind": "cutaway",
+    "title": "内部剖视",
+    "description": "沿正式剖面观察球芯、阀座、流道和传动部件。",
+    "duration": 15.0,
+    "source": "/videos/b-cutaway.mp4",
+    "poster": "/posters/b-cutaway.webp",
+    "captions": "/captions/b-cutaway.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "外形与切入"
+      },
+      {
+        "time": 2.5,
+        "title": "轴向剖视 · 开启 0°"
+      },
+      {
+        "time": 5.0,
+        "title": "轴向剖视 · 关闭 90°"
+      },
+      {
+        "time": 6.966666666666667,
+        "title": "横向剖视 · 球芯与近侧阀座"
+      },
+      {
+        "time": 9.0,
+        "title": "阀体与内部装配"
+      },
+      {
+        "time": 11.3,
+        "title": "阀杆与填料局部"
+      },
+      {
+        "time": 13.3,
+        "title": "恢复完整外观"
+      }
+    ]
+  },
+  {
+    "id": "b2-showcase",
+    "product": "b2",
+    "kind": "showcase",
+    "title": "综合产品展示",
+    "description": "按外观、启闭、装配与内部剖视的顺序观看完整展品。",
+    "duration": 56.266666666666666,
+    "source": "/videos/b2-showcase.mp4",
+    "poster": "/posters/b2-showcase.webp",
+    "captions": "/captions/b2-showcase.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "三片式耳轴固定球球阀"
+      },
+      {
+        "time": 2.3666666666666667,
+        "title": "360° 产品旋转"
+      },
+      {
+        "time": 13.9,
+        "title": "开启与关闭"
+      },
+      {
+        "time": 23.433333333333334,
+        "title": "零件爆炸与复原"
+      },
+      {
+        "time": 38.96666666666667,
+        "title": "内部剖视"
+      },
+      {
+        "time": 53.5,
+        "title": "片尾与概念声明"
+      }
+    ]
+  },
+  {
+    "id": "b2-turntable",
+    "product": "b2",
+    "kind": "turntable",
+    "title": "360° 产品旋转",
+    "description": "围绕完整装配旋转，观察阀体、法兰及驱动件的布置。",
+    "duration": 12.0,
+    "source": "/videos/b2-turntable.mp4",
+    "poster": "/posters/b2-turntable.webp",
+    "captions": "/captions/b2-turntable.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "完整装配"
+      },
+      {
+        "time": 3.0,
+        "title": "法兰与阀体"
+      },
+      {
+        "time": 7.0,
+        "title": "另一侧外观"
+      }
+    ]
+  },
+  {
+    "id": "b2-operation",
+    "product": "b2",
+    "kind": "operation",
+    "title": "开启与关闭",
+    "description": "跟随同步剖视窗，观察手轮经蜗杆和蜗轮传动；四圈输入对应球芯 90°。",
+    "duration": 10.0,
+    "source": "/videos/b2-operation.mp4",
+    "poster": "/posters/b2-operation.webp",
+    "captions": "/captions/b2-operation.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "开启姿态"
+      },
+      {
+        "time": 1.0333333333333334,
+        "title": "手轮带动球芯向关闭位置转动"
+      },
+      {
+        "time": 4.433333333333334,
+        "title": "关闭姿态"
+      },
+      {
+        "time": 5.666666666666667,
+        "title": "手轮反转，球芯复位"
+      },
+      {
+        "time": 9.066666666666666,
+        "title": "恢复开启"
+      }
+    ]
+  },
+  {
+    "id": "b2-exploded",
+    "product": "b2",
+    "kind": "exploded",
+    "title": "零件爆炸与复原",
+    "description": "观看零件按展示位置展开并回到装配状态。位移仅用于说明装配关系。",
+    "duration": 16.0,
+    "source": "/videos/b2-exploded.mp4",
+    "poster": "/posters/b2-exploded.webp",
+    "captions": "/captions/b2-exploded.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "完整装配"
+      },
+      {
+        "time": 1.5,
+        "title": "端体与零件逐步分离"
+      },
+      {
+        "time": 6.566666666666666,
+        "title": "观察展开的组件"
+      },
+      {
+        "time": 10.4,
+        "title": "逐步复原"
+      },
+      {
+        "time": 14.466666666666667,
+        "title": "恢复完整装配"
+      }
+    ]
+  },
+  {
+    "id": "b2-cutaway",
+    "product": "b2",
+    "kind": "cutaway",
+    "title": "内部剖视",
+    "description": "从切去部分外壳的正式剖面查看耳轴、阀座弹簧、填料和蜗轮蜗杆。",
+    "duration": 15.0,
+    "source": "/videos/b2-cutaway.mp4",
+    "poster": "/posters/b2-cutaway.webp",
+    "captions": "/captions/b2-cutaway.vtt",
+    "chapters": [
+      {
+        "time": 0.0,
+        "title": "三片式阀体与固定球支承"
+      },
+      {
+        "time": 3.066666666666667,
+        "title": "球芯、耳轴与弹簧阀座"
+      },
+      {
+        "time": 7.833333333333333,
+        "title": "阀杆、填料与压盖"
+      },
+      {
+        "time": 10.5,
+        "title": "蜗杆、16 齿蜗轮与键接阀杆"
+      },
+      {
+        "time": 13.933333333333334,
+        "title": "回看三片式阀体与固定球支承"
+      }
+    ]
+  }
+]

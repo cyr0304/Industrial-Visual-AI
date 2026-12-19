@@ -1,0 +1,44 @@
+@import "./iva-theme.css";
+
+/* 工程页同时供独立展示使用。工作台返回入口将样式限定于上传任务。 */
+body:has(.header-actions .back) {
+  background: var(--iva-bg);
+  color: var(--iva-text);
+  font-family: var(--iva-font);
+  --text: var(--iva-text);
+  --muted: var(--iva-muted);
+  --line: var(--iva-line);
+  --panel: var(--iva-panel);
+  --recess: var(--iva-raised);
+  --control: var(--iva-selected);
+  --accent: var(--iva-accent);
+}
+body:has(.header-actions .back) .top { min-height: 52px; }
+body:has(.header-actions .back) :is(.panel, .viewer) { border-radius: var(--iva-radius); }
+body:has(.header-actions .back) .panel { scrollbar-color: var(--iva-control) var(--iva-panel); }
+body:has(.header-actions .back) .structure { background: var(--iva-panel); }
+body:has(.header-actions .back) .viewport {
+  background: radial-gradient(ellipse at 48% 39%, var(--iva-stage-light), var(--iva-raised) 58%, var(--iva-stage));
+}
+body:has(.header-actions .back) :is(.back, .segmented, .search) { border-color: var(--iva-control); }
+body:has(.header-actions .back) :is(.tree-children, .property-heading, .dimensions div, .overlay-card) { border-color: var(--iva-line); }
+body:has(.header-actions .back) :is(.tree-row:hover, .axis-key, .view-hint) { background: var(--iva-raised); }
+body:has(.header-actions .back) .tree-row.selected { background: var(--iva-selected); box-shadow: inset 3px 0 var(--iva-accent); }
+body:has(.header-actions .back) .view-header h2 { font-family: var(--iva-font); }
+body:has(.header-actions .back) .notice { border-color: var(--iva-line); background: var(--iva-warning-bg); color: var(--iva-warning); }
+body:has(.header-actions .back) .toolbar-glass {
+  background: var(--iva-raised);
+  border-color: var(--iva-line);
+  border-radius: var(--iva-control-radius);
+  box-shadow: none;
+}
+body:has(.header-actions .back) .toolbar-glass .tool-button { color: var(--iva-text); }
+body:has(.header-actions .back) .tool-button:hover:not(:disabled) { background: var(--iva-selected); border-color: var(--iva-control); }
+body:has(.header-actions .back) button[aria-pressed="true"]:not(.node-name) {
+  color: var(--iva-accent);
+  background: var(--iva-selected);
+  border-color: var(--iva-accent);
+}
+body:has(.header-actions .back) :focus-visible { outline-color: var(--iva-focus); }
+body:has(.header-actions .back) .status i.good { background: var(--iva-success); }
+body:has(.header-actions .back) .status i.bad { background: var(--iva-error); }

@@ -1,0 +1,50 @@
+{
+  "id": "BV02-B",
+  "name": "尺寸变体球阀",
+  "description": "同系列浮动球结构，采用独立的大通径、端面距和六孔端法兰参数。手柄经阀杆直驱球芯。",
+  "model": "/models/bv02-b.glb",
+  "bom": "/products/concept-b-part-mapping.json",
+  "camera": {
+    "hero": [
+      1.02,
+      0.56,
+      1.2
+    ],
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "side": [
+      1,
+      0,
+      0
+    ],
+    "top": [
+      0,
+      1,
+      1e-05
+    ]
+  },
+  "animation": "/products/concept-b-motion.json",
+  "explosion": "/products/concept-b-explosion.json",
+  "section": "/products/concept-b-section.json",
+  "partCount": 21,
+  "bomCount": 21,
+  "capabilities": {
+    "partSelection": true,
+    "bomInspector": true,
+    "explodedView": true,
+    "mechanicalAnimation": true,
+    "sectionView": true,
+    "liveClipping": true
+  },
+  "parameters": {
+    "结构类型": "一体阀体、螺栓连接顶盖",
+    "驱动方式": "手动杠杆直驱",
+    "连接方式": "整体端法兰",
+    "通径半径": "0.320 BU",
+    "端面距": "4.314 BU",
+    "每端法兰孔": "6 个"
+  }
+}

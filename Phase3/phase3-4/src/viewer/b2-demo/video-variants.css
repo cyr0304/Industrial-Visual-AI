@@ -1,0 +1,19 @@
+#results-view .video-variants { min-width: 0; padding: 12px 14px; background: var(--surface); }
+#results-view .film-empty { position: absolute; inset: 0; display: grid; place-content: center; margin: 0; padding: 12px; color: #eef3f7; text-align: center; font-size: 14px; }
+#results-view #result-state > .video-variants { border: 1px solid var(--line); border-radius: var(--radius); margin-top: 12px; }
+#results-view #result-side > :is(#result-controls, #result-qa):not([hidden]) ~ .video-variants { border-top: 1px solid var(--line); }
+#results-view #result-side[data-film-open=true] { display: grid; gap: 10px; border: 0; background: transparent; overflow: visible; }
+#results-view #result-side[data-film-open=true] > :is(#result-qa, .video-variants) { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+#results-view #result-side[data-film-open=true] .variant-hint { display: none; }
+#results-view .video-variants h2 { margin: 0; font-size: 16px; }
+#results-view .video-variants p { color: var(--soft); margin: 4px 0 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+
+#results-view .showcase-card { display:grid; align-content:start; gap:8px; }
+#results-view .showcase-card[hidden], #results-view .showcase-card [hidden] { display:none; }
+#results-view .showcase-card .showcase-kicker { font-size:10px; letter-spacing:.14em; margin:0; font-weight:700; color:var(--accent); }
+#results-view .showcase-card h2 { font-size:20px; letter-spacing:.02em; }
+#results-view .showcase-card strong { font-size:14px; }
+#results-view .showcase-card .showcase-archive { border-top:1px solid var(--line); padding-top:9px; }
+#results-view .showcase-card progress { width:100%; accent-color:var(--accent); }
+#results-view .showcase-card button { justify-self:start; padding:5px 12px; border:1px solid var(--line-control); border-radius:var(--iva-control-radius); color:var(--accent); background:var(--surface); font:inherit; cursor:pointer; }
+#results-view .showcase-card button:focus-visible { outline:2px solid var(--focus); outline-offset:2px; }

@@ -1,0 +1,38 @@
+      <section class="panel" data-panel="guide" aria-label="讲解步骤">
+        <h2>从整机看到内部</h2>
+        <div class="steps" id="guide-steps">
+          <button type="button" data-step="0" aria-pressed="true"><span>认识整机</span><small>从手轮找到传动入口</small></button>
+          <button type="button" data-step="1" aria-pressed="false"><span>看懂开关</span><small>通过剖视看球芯的通孔</small></button>
+          <button type="button" data-step="2" aria-pressed="false"><span>拆开找零件</span><small>看清阀体与球芯的位置</small></button>
+        </div>
+        <p id="guide-detail" class="detail" aria-live="polite"></p>
+        <div id="b2-expansion" hidden></div>
+        <p id="b2-expansion-unavailable" class="detail" hidden>当前模型没有已核实的展开配置。</p>
+        <div id="guide-parts" hidden>
+          <h3>部件</h3>
+          <div class="part-buttons">
+            <button type="button" data-part="B201" aria-pressed="false">阀体</button>
+            <button type="button" data-part="B206" aria-pressed="false">球芯</button>
+            <button type="button" data-part="B225" aria-pressed="false">手轮</button>
+          </div>
+        </div>
+        <p id="part-detail" class="part-detail" aria-live="polite" hidden></p>
+        <button type="button" id="guide-next" class="primary" data-model-control disabled>下一步</button>
+      </section>
+      <section class="panel" data-panel="section" aria-label="剖视操作" hidden>
+        <h2>手轮怎么带动球芯？</h2>
+        <p class="detail">拖动开关行程，观察手轮、阀杆与球芯的联动。</p>
+      </section>
+      <section class="panel" data-panel="film" aria-label="影片章节" hidden>
+        <h2>从影片跳到三维</h2>
+        <div class="steps film-steps" id="chapters" hidden></div>
+        <p id="film-detail" class="detail" aria-live="polite"></p>
+        <button type="button" id="film-toggle" class="primary" data-model-control disabled>在三维中查看</button>
+      </section>
+      <section class="panel" id="motion-controls" aria-label="开关控制" hidden>
+        <div class="range-head"><label for="travel">开关行程</label><output id="range-output" for="travel">0%</output></div>
+        <input id="travel" type="range" min="0" max="100" value="0" step="1" data-model-control disabled>
+        <div class="range-labels"><span>全开</span><span>全关</span></div>
+        <div class="readouts"><div><span>手轮累计旋转</span><output id="turns">0.00 圈</output></div><div><span>球芯转角</span><output id="degrees">0°</output></div></div>
+        <div class="part-buttons"><button type="button" data-travel="0" data-model-control disabled>全开</button><button type="button" data-travel="1" data-model-control disabled>全关</button><button type="button" id="play-motion" data-model-control disabled>演示关闭</button></div>
+      </section>
